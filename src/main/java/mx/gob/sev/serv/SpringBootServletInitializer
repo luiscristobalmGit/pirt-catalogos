@@ -1,0 +1,13 @@
+package mx.gob.sev.serv;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.web.servlet.support.SpringBootServletInitializer;
+
+@SpringBootApplication(scanBasePackages = "mx.gob.sev.serv")
+public class PirtCatalogosApplication extends SpringBootServletInitializer {
+
+    public static void main(String[] args) {
+        SpringApplication.run(PirtCatalogosApplication.class, args);
+    }
+}

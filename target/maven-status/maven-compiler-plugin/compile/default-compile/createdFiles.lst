@@ -1,0 +1,6 @@
+mx\gob\sev\serv\service\CatalogosServiceImpl.class
+mx\gob\sev\serv\service\CatalogosService.class
+mx\gob\sev\serv\controller\CatalogosController.class
+mx\gob\sev\serv\config\SecurityConfig.class
+mx\gob\sev\serv\dto\CatalogoResponseDTO.class
+mx\gob\sev\serv\PirtCatalogosApplication.class
