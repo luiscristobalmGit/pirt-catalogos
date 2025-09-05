@@ -35,7 +35,8 @@ public class CatalogosServiceImpl implements CatalogosService {
                         new SqlOutParameter("NuevoId", Types.INTEGER)
                 )
                 .returningResultSet("resultset1", (ResultSet rs, int rowNum) -> {
-                    Map<String, Object> row = new HashMap<>();
+                    // Usar LinkedHashMap para respetar el orden de columnas del ResultSet
+                    Map<String, Object> row = new LinkedHashMap<>();
                     int colCount = rs.getMetaData().getColumnCount();
                     for (int i = 1; i <= colCount; i++) {
                         row.put(rs.getMetaData().getColumnLabel(i), rs.getObject(i));
